@@ -10,7 +10,7 @@ This method returns a ```Promise``` with a ```TEMP-TABLE``` JSON result returned
 
 ```typescript
 it('should query the new departments', () => {
-  oeAgent.query('Department', 'DeptCode = "PRC" OR DeptCode = "HRM"').then((result: any) => {
+  oeAgent.query('Department', 'DeptCode = "PRC" OR DeptCode = "HRM"').then((result) => {
     expect(result['Department'].length).toBeGreaterThan(0);
   });
 });
