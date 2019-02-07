@@ -22,5 +22,5 @@ const data = {
   ]
 };
 
-expect(oeAgent.create('Department', data)).toBe(true);
+oeAgent.create('Department', data);
 ```
