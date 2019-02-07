@@ -1,4 +1,4 @@
-Provides a way to create one or more records in a determined database table during the test execution.
+Creates one or more records in the informed database table during the test execution.
 
 ## Parameters
 |Attribute|Type|Name|
