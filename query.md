@@ -21,5 +21,4 @@ oeAgent.query('Department', 'DeptCode = "PRC" OR DeptCode = "HRM"').then((result
   //   }]
   // }
 });
-});
 ```
