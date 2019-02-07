@@ -4,4 +4,5 @@ OEAgent
 * [delete](https://github.com/totvs/oe-test-agent/wiki/delete)
 * [query](https://github.com/totvs/oe-test-agent/wiki/query)
 * Robot
+  * [alertClick](https://github.com/totvs/oe-test-agent/wiki/alertClick)
   * [windowSendKeys](https://github.com/totvs/oe-test-agent/wiki/windowSendKeys)
