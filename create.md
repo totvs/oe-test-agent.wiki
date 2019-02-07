@@ -9,7 +9,7 @@ Creates one or more records in the informed database table during the test execu
 This method returns a ```Promise``` with ```true``` value or with an ```Error``` instance depending if the command was successfully executed or not.
 
 ```typescript
-it('should create a new department', () => {
+it('should create new departments', () => {
   const data = {
     Department: [
       {
