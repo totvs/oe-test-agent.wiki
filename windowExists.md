@@ -1,6 +1,6 @@
 Tests if an application exists with the informed title.
 
-> Heads up! This method will consider all opened application in the OS.
+> This method will consider all opened application in the OS.
 
 ## Parameters
 |Attribute|Type|Name|
@@ -10,7 +10,7 @@ Tests if an application exists with the informed title.
 
 ** optional parameters.
 
-This method returns a ```Promise``` with ```true``` value if the informed windows exists, otherwise will return with a ```false``` value.
+This method returns a ```Promise``` with ```true``` value if the informed window exists, otherwise will return with a ```false``` value.
 
 ```typescript
 expect(oeAgent.windowExists('Question')).toBeTruthy();
